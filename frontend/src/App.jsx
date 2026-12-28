@@ -154,7 +154,7 @@ function App() {
         <section className="welcome-section" id="overview">
           <div>
             <p className="eyebrow">YOUR PRODUCTIVITY SPACE</p>
-            <h1>Make today <em>count.</em></h1>
+            <h1>Make everyday <em>count.</em></h1>
             <p className="welcome-description">
               A little progress each day adds up to big results.
             </p>
