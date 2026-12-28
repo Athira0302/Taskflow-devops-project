@@ -10,7 +10,7 @@ services:
       - taskflow-network
 
   backend:
-    build: ./backend
+    image: athira2raj/taskflow-backend:v1
     container_name: taskflow-backend
     restart: unless-stopped
     environment:
@@ -22,10 +22,7 @@ services:
       - taskflow-network
 
   frontend:
-    build:
-      context: ./frontend
-      args:
-        VITE_API_URL: /api
+    image: athira2raj/taskflow-frontend:v1
     container_name: taskflow-frontend
     restart: unless-stopped
     ports:
